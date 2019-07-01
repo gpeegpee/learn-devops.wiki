@@ -4,3 +4,4 @@
 * https://github.com/GrecoJava/custom-lint-rules
 
 * https://github.com/cch-robo/Android_Lint_SRP_Practice_Example
+* https://github.com/joho/awesome-code-review

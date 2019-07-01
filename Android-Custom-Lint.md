@@ -1,0 +1,4 @@
+* https://github.com/googlesamples/android-custom-lint-rules
+* https://github.com/siruozhao/android-custom-lint
+* https://github.com/bignerdranch/linette
+* https://github.com/GrecoJava/custom-lint-rules

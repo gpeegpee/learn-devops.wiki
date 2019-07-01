@@ -2,3 +2,5 @@
 * https://github.com/siruozhao/android-custom-lint
 * https://github.com/bignerdranch/linette
 * https://github.com/GrecoJava/custom-lint-rules
+
+* https://github.com/cch-robo/Android_Lint_SRP_Practice_Example

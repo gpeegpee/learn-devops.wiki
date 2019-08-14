@@ -5,3 +5,8 @@
 * Use marker interfaces to define types
 * Prefer executors to tasks and threads	
 * Use Exceptions rather than Return codes
+
+* https://www.evoketechnologies.com/blog/code-review-checklist-perform-effective-code-reviews/
+
+Android Best Practices
+* https://github.com/futurice/android-best-practices

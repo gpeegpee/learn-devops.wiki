@@ -10,3 +10,5 @@
 
 Android Best Practices
 * https://github.com/futurice/android-best-practices
+
+* https://gist.github.com/srivastavarobin/8954241
